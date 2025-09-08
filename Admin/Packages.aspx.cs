@@ -99,8 +99,6 @@ public partial class Member_Default : System.Web.UI.Page
                         if (a > 0)
                         {
 
-
-                          
                             txtcurrentpack.Text = objdashboard.ReturnLastPackName(lbActiveMember.Text);
                             txtcurrentamt.Text = objdashboard.ReturnLastPackAmt(lbActiveMember.Text);
                             warning.Visible = false;

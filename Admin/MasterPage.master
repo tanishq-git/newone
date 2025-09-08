@@ -350,7 +350,7 @@
              <%-- <li><a href="SalaryReport.aspx"><i class="material-icons-outlined">arrow_right</i>Salary Report</a>
               </li>
                --%>
-                 <li><a href="#"><i class="material-icons-outlined">arrow_right</i>Royalti Report</a>
+                 <li><a href="RoyaltyReport.aspx"><i class="material-icons-outlined">arrow_right</i>Royalty Report</a>
               </li>
                <li><a href="RewardReport.aspx"><i class="material-icons-outlined">arrow_right</i>Reward Report</a>
               </li>

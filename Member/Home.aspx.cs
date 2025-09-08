@@ -125,28 +125,28 @@ public partial class Member_Default : System.Web.UI.Page
     }
     private void loadBuiness()
     {
-        try
-        {
-            string sql = "EXEC [dbo].[BinaryBusiness]@UserName ='" + SessionData.Get<string>("Newuser") + "'";
-            DataTable dt = objcon.ReturnDataTableSql(sql);
-            if (dt.Rows.Count > 0)
-            {
-                lbtotalbusiness.Text = dt.Rows[0]["BusinessTotal"].ToString();
-                leftbusiness.Text = dt.Rows[0]["BusinessLeft"].ToString();
-                rightbusiness.Text = dt.Rows[0]["BusinessRight"].ToString();
-                AvailableleftBV.Text = dt.Rows[0]["BVLeftBalance"].ToString();
-                leftBV.Text = dt.Rows[0]["BVLeftTotal"].ToString();
-                AvailablerightBV.Text = dt.Rows[0]["BVRightBalance"].ToString();
-                rightBV.Text = dt.Rows[0]["BVRightTotal"].ToString();
-                Availableleftpv.Text = dt.Rows[0]["PVLeftBalance"].ToString();
-                leftpv.Text = dt.Rows[0]["PVLeftTotal"].ToString();
-                rightpv.Text = dt.Rows[0]["PVRightTotal"].ToString();
-                Availablerightpv.Text = dt.Rows[0]["PVRightBalance"].ToString();
+        //try
+        //{
+        //    string sql = "EXEC [dbo].[BinaryBusiness]@UserName ='" + SessionData.Get<string>("Newuser") + "'";
+        //    DataTable dt = objcon.ReturnDataTableSql(sql);
+        //    if (dt.Rows.Count > 0)
+        //    {
+        //        lbtotalbusiness.Text = dt.Rows[0]["BusinessTotal"].ToString();
+        //        leftbusiness.Text = dt.Rows[0]["BusinessLeft"].ToString();
+        //        rightbusiness.Text = dt.Rows[0]["BusinessRight"].ToString();
+        //        AvailableleftBV.Text = dt.Rows[0]["BVLeftBalance"].ToString();
+        //        leftBV.Text = dt.Rows[0]["BVLeftTotal"].ToString();
+        //        AvailablerightBV.Text = dt.Rows[0]["BVRightBalance"].ToString();
+        //        rightBV.Text = dt.Rows[0]["BVRightTotal"].ToString();
+        //        Availableleftpv.Text = dt.Rows[0]["PVLeftBalance"].ToString();
+        //        leftpv.Text = dt.Rows[0]["PVLeftTotal"].ToString();
+        //        rightpv.Text = dt.Rows[0]["PVRightTotal"].ToString();
+        //        Availablerightpv.Text = dt.Rows[0]["PVRightBalance"].ToString();
 
-            }
-        }
-        catch (Exception ex)
-        { }
+        //    }
+        //}
+        //catch (Exception ex)
+        //{ }
     }
     private void loadlist()
     {
